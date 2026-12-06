@@ -7,7 +7,7 @@
 
 body {
   min-height: 100vh;
-  background: linear-gradient(135deg, #667eea, #764ba2);
+  background: linear-gradient(135deg, #222636, #764ba2);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -15,7 +15,7 @@ body {
 }
 
 .game-container {
-  background: #fff;
+  background: #e4d6d6;
   padding: 2.5rem;
   border-radius: 16px;
   width: 100%;
